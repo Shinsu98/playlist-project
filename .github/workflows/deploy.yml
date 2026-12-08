@@ -88,6 +88,8 @@ jobs:
             .containerDefinitions[0].image = $IMAGE
             | .containerDefinitions[0].environment = [
                 {"name": "SPRING_PROFILES_ACTIVE", "value": "prod,loadtest"},
+                {"name": "SPRING_JPA_HIBERNATE_DDL_AUTO", "value": "update"},
+                {"name": "SPRING_BATCH_JDBC_INITIALIZE_SCHEMA", "value": "always"},
                 {"name": "RDS_URL", "value": $RDS_URL},
                 {"name": "RDS_USERNAME", "value": $RDS_USERNAME},
                 {"name": "RDS_PASSWORD", "value": $RDS_PASSWORD},
