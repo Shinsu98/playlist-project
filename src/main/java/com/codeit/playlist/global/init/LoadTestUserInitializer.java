@@ -15,7 +15,7 @@ import org.springframework.stereotype.Component;
 @Slf4j
 @RequiredArgsConstructor
 @Component
-@Profile({"dev", "local"})
+@Profile({"dev", "local", "loadtest"})
 public class LoadTestUserInitializer implements ApplicationRunner {
 
   @Value("${loadtest.user.prefix:tester}")

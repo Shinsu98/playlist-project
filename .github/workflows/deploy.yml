@@ -87,7 +87,7 @@ jobs:
             '
             .containerDefinitions[0].image = $IMAGE
             | .containerDefinitions[0].environment = [
-                {"name": "SPRING_PROFILES_ACTIVE", "value": "prod"},
+                {"name": "SPRING_PROFILES_ACTIVE", "value": "prod,loadtest"},
                 {"name": "RDS_URL", "value": $RDS_URL},
                 {"name": "RDS_USERNAME", "value": $RDS_USERNAME},
                 {"name": "RDS_PASSWORD", "value": $RDS_PASSWORD},
