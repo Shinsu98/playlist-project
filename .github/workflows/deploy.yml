@@ -121,7 +121,8 @@ jobs:
                 {"name": "KAFKA_BOOTSTRAP_SERVERS", "value": $KAFKA_BOOTSTRAP_SERVERS},
                 {"name": "KAFKA_USERNAME", "value": $KAFKA_USERNAME},
                 {"name": "KAFKA_PASSWORD", "value": $KAFKA_PASSWORD},
-                {"name": "OAUTH2_REDIRECT_BASE_URL", "value": $OAUTH2_REDIRECT_BASE_URL}
+                {"name": "OAUTH2_REDIRECT_BASE_URL", "value": $OAUTH2_REDIRECT_BASE_URL},
+                {"name": "LOADTEST_USER_COUNT", "value": "100"},
               ]
             ' \
             task-definition.json > tmp.json && mv tmp.json task-definition.json
