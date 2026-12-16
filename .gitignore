@@ -20,6 +20,11 @@ bin/
 !**/src/main/**/bin/
 !**/src/test/**/bin/
 
+### Jmeter ###
+jmeter/results/
+jmeter/results-aws/
+jmeter/jmeter.log
+
 ### IntelliJ IDEA ###
 .idea
 *.iws
